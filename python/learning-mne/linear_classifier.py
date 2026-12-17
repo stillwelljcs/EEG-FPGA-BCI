@@ -35,6 +35,7 @@ lda = LinearDiscriminantAnalysis()
 cv = RepeatedStratifiedKFold(n_splits=5, n_repeats=20, random_state=0)
 scores = cross_val_score(lda, X, y, cv=cv)
 
+print("Starting permutation test...")
 score, perm_scores, pvalue = permutation_test_score(
     lda, X, y, cv=cv, n_permutations=1000, random_state=0
 )

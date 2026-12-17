@@ -7,3 +7,4 @@ import numpy as np
 from scipy import signal
 import matplotlib.pyplot as plt
 from mne.datasets import eegbci
+

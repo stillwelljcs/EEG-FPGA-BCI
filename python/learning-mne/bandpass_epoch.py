@@ -1,6 +1,5 @@
 import mne
 import numpy as np
-import scipy.signal
 import matplotlib.pyplot as plt
 from mne.datasets import eegbci
 
